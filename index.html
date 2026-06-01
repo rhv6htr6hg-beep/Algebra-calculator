@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Granny Horror Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    h1 {
+      color: #d00;
+      margin-top: 20px;
+    }
+    p {
+      color: #aaa;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    iframe {
+      width: 100%;
+      height: 700px;
+      border: none;
+    }
+    .stealth-btn {
+      background-color: #d00; 
+      color: white; 
+      padding: 15px 30px; 
+      font-size: 18px; 
+      font-weight: bold; 
+      border: none; 
+      cursor: pointer; 
+      border-radius: 5px;
+      margin-top: 20px;
+      margin-bottom: 40px;
+      box-shadow: 0 0 15px rgba(221, 0, 0, 0.4);
+      transition: 0.2s;
+    }
+    .stealth-btn:hover {
+      background-color: #a00;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Granny Horror Game</h1>
+  <p>If the game screen below shows up blocked by your school network, click the red button below to bypass it.</p>
+
+  <!-- Method 1: The Google Translate Proxy Embed -->
+  <iframe 
+    src="https://translate.google.com/translate?sl=es&tl=en&u=https://www.crazygames.com/embed/creepy-granny-scream-scary-freddy" 
+    allowfullscreen>
+  </iframe>
+
+  <br>
+
+  <!-- Method 2: The Stealth Tab Opener Button -->
+  <button class="stealth-btn" onclick="stealthLaunch()">
+    LAUNCH IN STEALTH TAB (Bypass Filter)
+  </button>
+
+  <script>
+    function stealthLaunch() {
+      // Creates a hidden window that bypasses most extension trackers
+      var win = window.open();
+      if (!win) {
+        alert("Pop-up blocked! Please click the pop-up icon in your browser URL bar to allow this game to launch.");
+        return;
+      }
+      win.document.body.style.margin = '0';
+      win.document.body.style.height = '100vh';
+      win.document.body.style.backgroundColor = '#111';
+      
+      // Forces the secure game embed into the untraceable tab
+      var iframe = win.document.createElement('iframe');
+      iframe.style.width = '100%';
+      iframe.style.height = '100%';
+      iframe.style.border = 'none';
+      iframe.src = 'https://www.crazygames.com/embed/creepy-granny-scream-scary-freddy';
+      iframe.setAttribute('allowfullscreen', 'true');
+      
+      win.document.body.appendChild(iframe);
+    }
+  </script>
+
+</body>
+</html>
